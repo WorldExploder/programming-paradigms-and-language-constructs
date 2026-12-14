@@ -1,0 +1,17 @@
+$ python -m unittest lab_05.test_diary -v
+test_api_payload_and_token_not_in_errors (lab_05.test_diary.DiaryTests.test_api_payload_and_token_not_in_errors) ... ok
+test_buttons_and_direct_upload (lab_05.test_diary.DiaryTests.test_buttons_and_direct_upload) ... ok
+test_dates_and_week_parity (lab_05.test_diary.DiaryTests.test_dates_and_week_parity) ... ok
+test_document_and_private_chat_adapter (lab_05.test_diary.DiaryTests.test_document_and_private_chat_adapter) ... ok
+test_document_validation (lab_05.test_diary.DiaryTests.test_document_validation) ... ok
+test_failed_delivery_and_blocked_user (lab_05.test_diary.DiaryTests.test_failed_delivery_and_blocked_user) ... ok
+test_invalid_schedule (lab_05.test_diary.DiaryTests.test_invalid_schedule) ... ok
+test_invalid_upload_keeps_saved_schedule (lab_05.test_diary.DiaryTests.test_invalid_upload_keeps_saved_schedule) ... ok
+test_notifications_and_off (lab_05.test_diary.DiaryTests.test_notifications_and_off) ... ok
+test_request_date_uses_moscow (lab_05.test_diary.DiaryTests.test_request_date_uses_moscow) ... ok
+test_storage_restart_and_user_isolation (lab_05.test_diary.DiaryTests.test_storage_restart_and_user_isolation) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.006s
+
+OK

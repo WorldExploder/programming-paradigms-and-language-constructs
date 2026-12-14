@@ -1,0 +1,579 @@
+{
+  "note": "Временные исходники зависимостей для проверки без PyPI. Для behave и colorama приоритетны stable_trees.",
+  "stable_trees": {
+    "behave/behave": "7673da8324be5588642b23511ca4d7a134a0b0c1",
+    "tartley/colorama": "3de9f013df4b470069d03d250224062e8cf15c49"
+  },
+  "sources": [
+    {
+      "repository": "tartley/colorama",
+      "path": "colorama/__init__.py",
+      "blob": "ab62b5328b8d915f9a9fbe75f3bfc50020ef62d8"
+    },
+    {
+      "repository": "tartley/colorama",
+      "path": "colorama/ansi.py",
+      "blob": "543f39b87966468bccacd37d409130578954dce2"
+    },
+    {
+      "repository": "tartley/colorama",
+      "path": "colorama/ansitowin32.py",
+      "blob": "7966fbc6758883245da6b87236559025b64c16a6"
+    },
+    {
+      "repository": "tartley/colorama",
+      "path": "colorama/initialise.py",
+      "blob": "6e01026cb5550432c5a0367dbfac4f50a5cb4a4b"
+    },
+    {
+      "repository": "tartley/colorama",
+      "path": "colorama/win32.py",
+      "blob": "841b0e270a381cdfaca544a9be976d7276d83b1e"
+    },
+    {
+      "repository": "tartley/colorama",
+      "path": "colorama/winterm.py",
+      "blob": "facfca9cb61bef410dc39cd8f929b872c6ab9572"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/__init__.py",
+      "blob": "cae180f3e66d28c1ad30880c9df0b79d96a32895"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/__main__.py",
+      "blob": "4cca6362d8298ea2d527d6fd64fa78fd6efa6d60"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/_stepimport.py",
+      "blob": "00130fbbeb04fb4912c4252b276adeaa7921594b"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/_types.py",
+      "blob": "71811a39b355682b18cef33c589bbab474b397f4"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/active_tag/__init__.py",
+      "blob": "9980b172901376e950a5404a1f38ae95bf1285a0"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/active_tag/python.py",
+      "blob": "51536db0b787805771eb128102f2adeb826979d2"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/active_tag/python_feature.py",
+      "blob": "27bf4b75b837da3dba613dcd638e5a1736aa3ccf"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/api/__init__.py",
+      "blob": "1312c0a1eb2df700a240d498cde89a97938c8c5b"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/api/async_step.py",
+      "blob": "dd22eff2fedb447e89d0d48594d36c8fd654162e"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/api/formatter.py",
+      "blob": "ec1e2e1bbe0b47b91fc421ed35a864441e0df375"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/api/pending_step.py",
+      "blob": "12cfb1f34141db2ba6634678ddde23bfecf27491"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/api/runner.py",
+      "blob": "d54f97b06d0b99020c3c91551d0c0b0694ac3cf6"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/api/runtime_constraint.py",
+      "blob": "3a35d82c27b999d031e78e206dd24a289790ee50"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/api/step_matchers.py",
+      "blob": "ab644e619b845b3202e51bfbe1c2599e6fc1fdcc"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/async_step.py",
+      "blob": "fdcca491e2a13884a6fa1c681c4c53f6f8d7b0b1"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/capture.py",
+      "blob": "553b9f7c51eb14cb1c1691dee5e1cecb155bf5f8"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/configuration.py",
+      "blob": "e173ba8efcf349f3f21531202263c099694c13df"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/constant.py",
+      "blob": "c2c61dca5299a20110facf45f100bbc0dd62d62f"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/contrib/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/contrib/csv_table_from_file.py",
+      "blob": "6e482cd762bb6892e7c93eafc7a046db27896c00"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/contrib/formatter_missing_steps.py",
+      "blob": "084ecca6ced225c50c8acf1d1d237984e1cfa8c0"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/contrib/scenario_autoretry.py",
+      "blob": "96fb31faa8fea738aa8ff6f1b2daa7ee274da76b"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/cucumber_expression.py",
+      "blob": "276269c948d618194aebe2a0f2f649f9ffa2d7e3"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/exception.py",
+      "blob": "8a6b428141b605b35904b36155ee97bb75784b49"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/exception_util.py",
+      "blob": "e8f5b631e7e087f927a8444a884f892df8175031"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/fixture.py",
+      "blob": "428e25fcbfc267b3e1a24d08aeff5107f523e490"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/__init__.py",
+      "blob": "cf799f9afe0e4c847f5ec466424142c14d43b63d"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/_builtins.py",
+      "blob": "2fd1b32b25e1f24271489e0f44ba94118aa03364"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/_registry.py",
+      "blob": "2813530ee0d0eaaace859dc78d59621f9479acdd"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/ansi_escapes.py",
+      "blob": "6d0e235f8b2d466954148e169062725194940506"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/api.py",
+      "blob": "22c2ea5a79c7a65f5ca23db8502b617c8149ed55"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/bad_steps.py",
+      "blob": "8f2e68fa2ad6fe8a91650e45a4e61d20785a4d4c"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/base.py",
+      "blob": "4017f1ccdb306df6865442d8684e5ed3b98b1cdf"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/base2.py",
+      "blob": "834e531fe06608a066546a33f917537297929c9e"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/captured.py",
+      "blob": "b58f29232ed4463eb6b1078bbcc03a9180030731"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/formatters.py",
+      "blob": "73ab70fb2e8e2c0f8e4731ef1c916e820b9bea88"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/json.py",
+      "blob": "48412dbfe7165e6d4f2e688db9ea61edcc588e07"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/null.py",
+      "blob": "9d9c4f0a22dc866a433e2886bc3d923fde19a0a6"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/plain.py",
+      "blob": "6885d8eec231a70e9e20102c3c52f0013775d1b0"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/pretty.py",
+      "blob": "9f0405e3cc22283a3ea670dddd21fb6b66267d85"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/progress.py",
+      "blob": "c2609252883a58ddd79a0bb509955361128a208e"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/rerun.py",
+      "blob": "72f2b731304f97c20d2b6cf65f5a27e4be0be7dc"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/sphinx_steps.py",
+      "blob": "7e6360ebdd184b6201e7be7077e298af8c77aab8"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/sphinx_util.py",
+      "blob": "6f585f388a48b12c655bc0b01f756028d373fda2"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/steps.py",
+      "blob": "4ad1f0f287ffda2fdf64dab757553394636c9d64"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/steps_code.py",
+      "blob": "77ea731f5ae28ab6539e2f8979d2ca7fcab59a49"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/formatter/tags.py",
+      "blob": "27fa40a4a70f22fc90e02779b6b6b58ca8dcfb0c"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/i18n.py",
+      "blob": "76cc6de0209128b047830e8ecb2488885c7a3662"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/importer.py",
+      "blob": "945589208fc4fed7ebeedf22393bb9f8d2a34b7c"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/json_parser.py",
+      "blob": "cbc589e3ece4764d055b372dd2eea823f1b06b79"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/log_capture.py",
+      "blob": "7bcdc157683dd676f1803a1318eec85118adc724"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/log_config.py",
+      "blob": "1e9a2489f83a2512da978b0d703ca1432760ea4e"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/matchers.py",
+      "blob": "b38600e9cf1276faaca709e0f812845526ea1c28"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/model.py",
+      "blob": "762245e767b6552f025dd702c2d88d457d3655b9"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/model_core.py",
+      "blob": "b2a9f774c0bdb7b838fad9fa8cf03293ea8c9983"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/model_describe.py",
+      "blob": "2d6565b18b201f771e3d5e9bc5788b2c94810cdd"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/model_type.py",
+      "blob": "4b43b36918a0b96f79a7d8877a717c21b243ac62"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/model_visitor.py",
+      "blob": "21fcca6bf1e6de3cf80b31a28fdd92ffd36e8c58"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/parameter_type.py",
+      "blob": "8d9b65e11b61c2c8a1df8e862034d0651f1941b6"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/parser.py",
+      "blob": "b6cabd6cb3bc246ac9201157173e6aeb00173e4b"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/pathutil.py",
+      "blob": "008a365db7017d20689509789bb919c4c6ad2fb2"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/python_feature.py",
+      "blob": "802c3a2e888920f74d3411e75d3acdf65cab1b26"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/reporter/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/reporter/base.py",
+      "blob": "eaf5e74b0fc7611ae9993d58678d2dab686d67ed"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/reporter/junit.py",
+      "blob": "391a65204e0e38cb47f4462c434be1fdabc3e7ae"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/reporter/summary.py",
+      "blob": "5674141866794a924907ef668d30725086e9ec82"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/runner.py",
+      "blob": "02de579a7c5f19a67a99afbfc1cdf4aeba41a503"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/runner_plugin.py",
+      "blob": "26013fe7d28fe739e33f81337a9c4d503a229df3"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/runner_util.py",
+      "blob": "42df18a5569615359459cfcb4542950e9a6d843f"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/step_registry.py",
+      "blob": "6c81eb8578a2a73aafae395f9c7088c31ff361c3"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/summary.py",
+      "blob": "71d15835c2a3fed5eaa690bc3b6adb3965cf0c71"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/tag_expression/__init__.py",
+      "blob": "edde6a09df9a649c91fff84b3832ccb821161c21"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/tag_expression/builder.py",
+      "blob": "f16bad9df10199a68d2b63fc404ef1d9ead9df6f"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/tag_expression/model.py",
+      "blob": "a6638430b644353473a116d2a5e60d80bda39e1c"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/tag_expression/parser.py",
+      "blob": "2c553b04a8c4082a75ddcebd9aa9d6f1ec824a3b"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/tag_matcher.py",
+      "blob": "59c488a59756322760cbf0c08409ebf4e4d915d4"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/textutil.py",
+      "blob": "a00b61f5d7f9634ef8fe1eae1ad2d5ae63d55c46"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/userdata.py",
+      "blob": "dda352c0c72539679828615a38eac7bafe0cbbb6"
+    },
+    {
+      "repository": "behave/behave",
+      "path": "behave/version.py",
+      "blob": "83ead6572c870cb6457d7cc5566cbebf04cc6b3b"
+    },
+    {
+      "repository": "jenisys/parse_type",
+      "path": "parse_type/__init__.py",
+      "blob": "898c5b437f591feba2102da7db922c314fff1bb9"
+    },
+    {
+      "repository": "jenisys/parse_type",
+      "path": "parse_type/builder.py",
+      "blob": "ed5cda18ea2ea6fb4f9fca54e0927d2055d96ce4"
+    },
+    {
+      "repository": "jenisys/parse_type",
+      "path": "parse_type/cardinality.py",
+      "blob": "68577671560c5820f5ef32b66d354c7a66cddd9f"
+    },
+    {
+      "repository": "jenisys/parse_type",
+      "path": "parse_type/cardinality_field.py",
+      "blob": "4e892edde28bc39517bb02e8a7e2de60a6ec12a0"
+    },
+    {
+      "repository": "jenisys/parse_type",
+      "path": "parse_type/cfparse.py",
+      "blob": "1032a8744c97fd5687b714259fa622c910b6ee13"
+    },
+    {
+      "repository": "jenisys/parse_type",
+      "path": "parse_type/parse.py",
+      "blob": "fd1a01d8c0fdc5311b277826ad901d17026ac574"
+    },
+    {
+      "repository": "jenisys/parse_type",
+      "path": "parse_type/parse_util.py",
+      "blob": "0e5ee73560a46f34527ce1911e64d82cc6feae6e"
+    },
+    {
+      "repository": "benjaminp/six",
+      "path": "six.py",
+      "blob": "a0a9abb89f301038c8d29e929dd1c5c0a01d04c2"
+    },
+    {
+      "repository": "cucumber/tag-expressions",
+      "path": "python/src/cucumber_tag_expressions/__init__.py",
+      "blob": "3c533b7a220310d95e31700ef5d521f36ed2c8f9"
+    },
+    {
+      "repository": "cucumber/tag-expressions",
+      "path": "python/src/cucumber_tag_expressions/model.py",
+      "blob": "e46cbaa5794386b470761755fa919acdf0f6c8d4"
+    },
+    {
+      "repository": "cucumber/tag-expressions",
+      "path": "python/src/cucumber_tag_expressions/parser.py",
+      "blob": "749ce38881c2792ebf569a1241de1922c5848599"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/argument.py",
+      "blob": "c21bb6bd2034d75d7fcdc0069c0083b617c1e008"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/ast.py",
+      "blob": "5acd1fdd1fdf096ff8e6984d78b3632ecfb2d3d5"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/combinatorial_generated_expression_factory.py",
+      "blob": "5ddc605835e72123f60bab226d6c1bec16421229"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/errors.py",
+      "blob": "4edaf8e294f841b1b3df96a50e4eeed1200b1a0e"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/expression.py",
+      "blob": "f58203027b557709000b1d40b76b2333ddc81a6e"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/expression_generator.py",
+      "blob": "bf1eab638eac5c4c92f7cee1363cb0fe4f6e16f0"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/expression_parser.py",
+      "blob": "dcfcee2717243a49dd269c28f422b4f130e12847"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/expression_tokenizer.py",
+      "blob": "571b3e3bf550971b949ba05b0512899bed2ac3ce"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/generated_expression.py",
+      "blob": "09b9a37bc1378016f9702b1009fad810e5499c5a"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/group.py",
+      "blob": "e6a1d54e03988453701361670d60e6f4d64ebe23"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/group_builder.py",
+      "blob": "91b27a1c497a8689b4bbfd5e2d0bfae38f23cea8"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/parameter_type.py",
+      "blob": "a3dfca55636ea7c498ac92f37c12768096ba32e6"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/parameter_type_matcher.py",
+      "blob": "ef91beb197c077ca948cb71f2cbf4ba4cc2d0e32"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/parameter_type_registry.py",
+      "blob": "48332d9669769a687222a96dd3e1254a73369a93"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/regular_expression.py",
+      "blob": "6261a228a04694802fd8ab4698f3da43bcc0a491"
+    },
+    {
+      "repository": "cucumber/cucumber-expressions",
+      "path": "python/src/cucumber_expressions/tree_regexp.py",
+      "blob": "bb2ef9160535442b006cbe0604573e4fb51bde31"
+    },
+    {
+      "repository": "r1chardj0n3s/parse",
+      "path": "parse/__init__.py",
+      "blob": "43054c3d0e853f56d820ef1560d9aa686a1c7b07"
+    }
+  ]
+}

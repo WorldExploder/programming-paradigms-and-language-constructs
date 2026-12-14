@@ -1,0 +1,12 @@
+$ python -m unittest lab_06.test_conversation -v
+test_cancel_does_not_change_saved_data (lab_06.test_conversation.ConversationTests.test_cancel_does_not_change_saved_data) ... ok
+test_exactly_three_states_and_confirm (lab_06.test_conversation.ConversationTests.test_exactly_three_states_and_confirm) ... ok
+test_invalid_time_and_confirmation (lab_06.test_conversation.ConversationTests.test_invalid_time_and_confirmation) ... ok
+test_no_returns_to_import (lab_06.test_conversation.ConversationTests.test_no_returns_to_import) ... ok
+test_sessions_independent (lab_06.test_conversation.ConversationTests.test_sessions_independent) ... ok
+test_start_keeps_saved_preferences (lab_06.test_conversation.ConversationTests.test_start_keeps_saved_preferences) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

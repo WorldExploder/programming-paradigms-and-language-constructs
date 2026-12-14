@@ -1,0 +1,9 @@
+$ python -m unittest lab_02.lab_python_oop.test_shapes -v
+test_areas_for_variant_17 (lab_02.lab_python_oop.test_shapes.ShapeTests.test_areas_for_variant_17) ... ok
+test_color_and_invalid_size (lab_02.lab_python_oop.test_shapes.ShapeTests.test_color_and_invalid_size) ... ok
+test_inheritance_and_abstract_class (lab_02.lab_python_oop.test_shapes.ShapeTests.test_inheritance_and_abstract_class) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

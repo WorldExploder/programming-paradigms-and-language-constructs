@@ -1,0 +1,9 @@
+$ python -m unittest discover -v
+test_add_and_complete (test_tasks.TaskTests.test_add_and_complete) ... ok
+test_input_errors (test_tasks.TaskTests.test_input_errors) ... ok
+test_save_and_load (test_tasks.TaskTests.test_save_and_load) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

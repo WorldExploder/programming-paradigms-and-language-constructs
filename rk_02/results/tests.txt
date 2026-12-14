@@ -1,0 +1,9 @@
+$ python -m unittest rk_02.test_queries -v
+test_a1_related_sorted (rk_02.test_queries.QueryTests.test_a1_related_sorted) ... ok
+test_a2_sum_by_id (rk_02.test_queries.QueryTests.test_a2_sum_by_id) ... ok
+test_a3_many_to_many (rk_02.test_queries.QueryTests.test_a3_many_to_many) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

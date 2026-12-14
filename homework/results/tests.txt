@@ -1,0 +1,11 @@
+$ python -m unittest homework.test_grades -v
+test_cli_valid_and_invalid (homework.test_grades.GradeTests.test_cli_valid_and_invalid) ... ok
+test_comments_and_whitespace (homework.test_grades.GradeTests.test_comments_and_whitespace) ... ok
+test_exact_average_and_tie (homework.test_grades.GradeTests.test_exact_average_and_tie) ... ok
+test_histogram (homework.test_grades.GradeTests.test_histogram) ... ok
+test_invalid_input (homework.test_grades.GradeTests.test_invalid_input) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.087s
+
+OK

@@ -1,0 +1,7 @@
+$ python -m unittest rk_01.test_variants -v
+test_all_aggregates (rk_01.test_variants.VariantTests.test_all_aggregates) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

@@ -1,0 +1,9 @@
+$ python -m unittest lab_03.test_generators -v
+test_field_keeps_false_and_skips_none (lab_03.test_generators.GeneratorTests.test_field_keeps_false_and_skips_none) ... ok
+test_random_bounds_and_count (lab_03.test_generators.GeneratorTests.test_random_bounds_and_count) ... ok
+test_unique_with_generator_and_case (lab_03.test_generators.GeneratorTests.test_unique_with_generator_and_case) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

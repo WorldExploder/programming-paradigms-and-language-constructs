@@ -1,28 +1,48 @@
-"""Запуск всех модульных и BDD-проверок из корня репозитория."""
+"""Единая проверка работ. --core пропускает только BDD, требующие behave."""
+import argparse
+from pathlib import Path
 import subprocess
 import sys
-from pathlib import Path
 
-root = Path(__file__).resolve().parent
-directories = [
-    'labs/01_basics', 'labs/02_oop', 'labs/03_functional',
-    'labs/04_testing', 'labs/05_patterns', 'labs/06_bot',
-    'labs/07_fsm_bot', 'homework/01_task_manager', 'assessments/rk_02',
-]
-failed = []
-for directory in directories:
-    print(f'\n--- {directory} ---', flush=True)
-    result = subprocess.run([sys.executable, '-m', 'unittest', 'discover', '-v'],
-                            cwd=root / directory)
-    if result.returncode:
-        failed.append(directory)
-for directory in ['labs/04_testing', 'labs/05_patterns']:
-    print(f'\n--- BDD {directory} ---', flush=True)
-    result = subprocess.run([sys.executable, '-m', 'behave', '--no-color'],
-                            cwd=root / directory)
-    if result.returncode:
-        failed.append(directory + ' BDD')
-if failed:
-    print('Не прошли проверки:', ', '.join(failed))
-    raise SystemExit(1)
-print('\nВсе проверки пройдены.')
+ROOT = Path(__file__).parent
+GROUPS = {
+    'lab_01': ['-m', 'unittest', 'lab_01.test_equations', '-v'],
+    'lab_02': ['-m', 'unittest', 'lab_02.lab_python_oop.test_shapes', '-v'],
+    'lab_03': ['-m', 'unittest', 'lab_03.test_generators', '-v'],
+    'lab_04': ['-m', 'unittest', 'lab_04.test_pipeline', '-v'],
+    'lab_05': ['-m', 'unittest', 'lab_05.test_diary', '-v'],
+    'lab_06': ['-m', 'unittest', 'lab_06.test_conversation', '-v'],
+    'rk_01': ['-m', 'unittest', 'rk_01.test_variants', '-v'],
+    'rk_02': ['-m', 'rk_02.main'],
+    'homework': ['-m', 'unittest', 'homework.test_grades', '-v'],
+}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--core', action='store_true')
+    args = parser.parse_args()
+    failed = []
+    for folder, arguments in GROUPS.items():
+        print(f'\n{folder}', flush=True)
+        result = subprocess.run([sys.executable, *arguments], cwd=ROOT)
+        if result.returncode:
+            failed.append(folder)
+    for folder in ('extras/testing', 'extras/patterns', 'extras/task_manager'):
+        print(f'\n{folder}', flush=True)
+        result = subprocess.run([sys.executable, '-m', 'unittest', 'discover', '-v'], cwd=ROOT/folder)
+        if result.returncode:
+            failed.append(folder)
+        if not args.core and folder != 'extras/task_manager':
+            result = subprocess.run([sys.executable, '-m', 'behave'], cwd=ROOT/folder)
+            if result.returncode:
+                failed.append(folder+' BDD')
+    if failed:
+        print('Не пройдены:', ', '.join(failed))
+        return 1
+    print('Проверки Python пройдены.' + (' BDD пропущены (--core).' if args.core else ' BDD пройдены.'))
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

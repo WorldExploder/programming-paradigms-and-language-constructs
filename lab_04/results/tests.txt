@@ -1,0 +1,9 @@
+$ python -m unittest lab_04.test_pipeline -v
+test_chain (lab_04.test_pipeline.PipelineTests.test_chain) ... ok
+test_decorator (lab_04.test_pipeline.PipelineTests.test_decorator) ... ok
+test_timers_propagate_exceptions (lab_04.test_pipeline.PipelineTests.test_timers_propagate_exceptions) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

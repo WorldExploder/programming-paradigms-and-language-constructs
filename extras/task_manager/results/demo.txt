@@ -1,0 +1,3 @@
+$ python main.py --file demo_tasks.json list
+[x] 1: Выполнить лабораторную 1
+[ ] 2: Подготовить отчёт

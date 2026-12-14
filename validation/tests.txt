@@ -1,0 +1,180 @@
+
+lab_01
+Ошибка: введите конечное действительное число.
+Ошибка: введите конечное действительное число.
+Ошибка: введите конечное действительное число.
+Ошибка: введите конечное действительное число.
+
+lab_02
+
+lab_03
+
+lab_04
+
+lab_05
+
+lab_06
+
+rk_01
+
+rk_02
+
+homework
+
+extras/testing
+USING RUNNER: behave.runner:Runner
+Feature: Biquadratic equation # features/equation.feature:1
+
+  Scenario: Four real roots         # features/equation.feature:2
+    Given coefficients 1, -5, 4     # features/steps/equation_steps.py:5
+    When I solve the equation       # features/steps/equation_steps.py:10
+    Then the roots are -2, -1, 1, 2 # features/steps/equation_steps.py:15
+
+  Scenario: No real roots        # features/equation.feature:7
+    Given coefficients 1, 0, 1   # features/steps/equation_steps.py:5
+    When I solve the equation    # features/steps/equation_steps.py:10
+    Then there are no real roots # features/steps/equation_steps.py:20
+
+  Scenario: Repeated roots      # features/equation.feature:12
+    Given coefficients 1, -2, 1 # features/steps/equation_steps.py:5
+    When I solve the equation   # features/steps/equation_steps.py:10
+    Then the roots are -1, 1    # features/steps/equation_steps.py:15
+
+1 feature passed, 0 failed, 0 skipped
+3 scenarios passed, 0 failed, 0 skipped
+9 steps passed, 0 failed, 0 skipped
+Took 0min 0.000s
+
+extras/patterns
+USING RUNNER: behave.runner:Runner
+Feature: Printing documents # features/patterns.feature:1
+
+  Scenario: Create a Markdown document  # features/patterns.feature:2
+    Given a Markdown creator            # features/steps/pattern_steps.py:7
+    When I render the title Report      # features/steps/pattern_steps.py:12
+    Then the document is # Report       # features/steps/pattern_steps.py:17
+
+  Scenario: Send a document through the adapter  # features/patterns.feature:7
+    Given an adapted mock printer                # features/steps/pattern_steps.py:22
+    When I send Report to the adapter            # features/steps/pattern_steps.py:28
+    Then the old printer receives Report         # features/steps/pattern_steps.py:33
+
+  Scenario: Use a student pricing strategy  # features/patterns.feature:12
+    Given a student print order             # features/steps/pattern_steps.py:38
+    When I calculate the price of 17 pages  # features/steps/pattern_steps.py:43
+    Then the price is 51                    # features/steps/pattern_steps.py:48
+
+1 feature passed, 0 failed, 0 skipped
+3 scenarios passed, 0 failed, 0 skipped
+9 steps passed, 0 failed, 0 skipped
+Took 0min 0.001s
+
+extras/task_manager
+Проверки Python пройдены. BDD пройдены.
+test_all_paradigms (lab_01.test_equations.EquationTests.test_all_paradigms) ... ok
+test_invalid_argument_is_retried (lab_01.test_equations.EquationTests.test_invalid_argument_is_retried) ... ok
+test_keyboard_and_finite_values (lab_01.test_equations.EquationTests.test_keyboard_and_finite_values) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+test_areas_for_variant_17 (lab_02.lab_python_oop.test_shapes.ShapeTests.test_areas_for_variant_17) ... ok
+test_color_and_invalid_size (lab_02.lab_python_oop.test_shapes.ShapeTests.test_color_and_invalid_size) ... ok
+test_inheritance_and_abstract_class (lab_02.lab_python_oop.test_shapes.ShapeTests.test_inheritance_and_abstract_class) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+test_field_keeps_false_and_skips_none (lab_03.test_generators.GeneratorTests.test_field_keeps_false_and_skips_none) ... ok
+test_random_bounds_and_count (lab_03.test_generators.GeneratorTests.test_random_bounds_and_count) ... ok
+test_unique_with_generator_and_case (lab_03.test_generators.GeneratorTests.test_unique_with_generator_and_case) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+test_chain (lab_04.test_pipeline.PipelineTests.test_chain) ... ok
+test_decorator (lab_04.test_pipeline.PipelineTests.test_decorator) ... ok
+test_timers_propagate_exceptions (lab_04.test_pipeline.PipelineTests.test_timers_propagate_exceptions) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+test_api_payload_and_token_not_in_errors (lab_05.test_diary.DiaryTests.test_api_payload_and_token_not_in_errors) ... ok
+test_buttons_and_direct_upload (lab_05.test_diary.DiaryTests.test_buttons_and_direct_upload) ... ok
+test_dates_and_week_parity (lab_05.test_diary.DiaryTests.test_dates_and_week_parity) ... ok
+test_document_and_private_chat_adapter (lab_05.test_diary.DiaryTests.test_document_and_private_chat_adapter) ... ok
+test_document_validation (lab_05.test_diary.DiaryTests.test_document_validation) ... ok
+test_failed_delivery_and_blocked_user (lab_05.test_diary.DiaryTests.test_failed_delivery_and_blocked_user) ... ok
+test_invalid_schedule (lab_05.test_diary.DiaryTests.test_invalid_schedule) ... ok
+test_invalid_upload_keeps_saved_schedule (lab_05.test_diary.DiaryTests.test_invalid_upload_keeps_saved_schedule) ... ok
+test_notifications_and_off (lab_05.test_diary.DiaryTests.test_notifications_and_off) ... ok
+test_request_date_uses_moscow (lab_05.test_diary.DiaryTests.test_request_date_uses_moscow) ... ok
+test_storage_restart_and_user_isolation (lab_05.test_diary.DiaryTests.test_storage_restart_and_user_isolation) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.006s
+
+OK
+test_cancel_does_not_change_saved_data (lab_06.test_conversation.ConversationTests.test_cancel_does_not_change_saved_data) ... ok
+test_exactly_three_states_and_confirm (lab_06.test_conversation.ConversationTests.test_exactly_three_states_and_confirm) ... ok
+test_invalid_time_and_confirmation (lab_06.test_conversation.ConversationTests.test_invalid_time_and_confirmation) ... ok
+test_no_returns_to_import (lab_06.test_conversation.ConversationTests.test_no_returns_to_import) ... ok
+test_sessions_independent (lab_06.test_conversation.ConversationTests.test_sessions_independent) ... ok
+test_start_keeps_saved_preferences (lab_06.test_conversation.ConversationTests.test_start_keeps_saved_preferences) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+test_all_aggregates (rk_01.test_variants.VariantTests.test_all_aggregates) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+test_a1_related_sorted (rk_02.test_queries.QueryTests.test_a1_related_sorted) ... ok
+test_a2_sum_by_id (rk_02.test_queries.QueryTests.test_a2_sum_by_id) ... ok
+test_a3_many_to_many (rk_02.test_queries.QueryTests.test_a3_many_to_many) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+test_cli_valid_and_invalid (homework.test_grades.GradeTests.test_cli_valid_and_invalid) ... ok
+test_comments_and_whitespace (homework.test_grades.GradeTests.test_comments_and_whitespace) ... ok
+test_exact_average_and_tie (homework.test_grades.GradeTests.test_exact_average_and_tie) ... ok
+test_histogram (homework.test_grades.GradeTests.test_histogram) ... ok
+test_invalid_input (homework.test_grades.GradeTests.test_invalid_input) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.086s
+
+OK
+test_four_real_roots (test_equation.EquationTests.test_four_real_roots) ... ok
+test_no_real_roots (test_equation.EquationTests.test_no_real_roots) ... ok
+test_repeated_roots (test_equation.EquationTests.test_repeated_roots) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+test_adapter_with_mock (test_patterns.PatternTests.test_adapter_with_mock) ... ok
+test_factory_method (test_patterns.PatternTests.test_factory_method) ... ok
+test_strategy (test_patterns.PatternTests.test_strategy) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+test_add_and_complete (test_tasks.TaskTests.test_add_and_complete) ... ok
+test_input_errors (test_tasks.TaskTests.test_input_errors) ... ok
+test_save_and_load (test_tasks.TaskTests.test_save_and_load) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

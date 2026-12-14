@@ -1,0 +1,13 @@
+$ python -m unittest lab_01.test_equations -v
+Ошибка: введите конечное действительное число.
+Ошибка: введите конечное действительное число.
+Ошибка: введите конечное действительное число.
+Ошибка: введите конечное действительное число.
+test_all_paradigms (lab_01.test_equations.EquationTests.test_all_paradigms) ... ok
+test_invalid_argument_is_retried (lab_01.test_equations.EquationTests.test_invalid_argument_is_retried) ... ok
+test_keyboard_and_finite_values (lab_01.test_equations.EquationTests.test_keyboard_and_finite_values) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
